@@ -38,7 +38,7 @@ Total: **19,956** lines of code across **138** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,237 · **Forks**: 85 · **Open issues**: 148 · **Contributors**: 44
+- **Stars**: 1,238 · **Forks**: 86 · **Open issues**: 148 · **Contributors**: 44
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **19,956** lines of code across **138** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 24 | 0 | 2 | 0 | 31 |
-| last60d | 2026-10-06 | 3 | 35 | 1 | 5 | 4 | 43 |
-| 90d | 2026-09-06 | 3 | 48 | 1 | 8 | 6 | 61 |
-| last180d | 2026-06-08 | 3 | 75 | 5 | 9 | 8 | 83 |
-| 360d | 2025-12-10 | 17 | 141 | 9 | 52 | 15 | 207 |
-| last720d | 2024-12-15 | 20 | 156 | 10 | 64 | 15 | 232 |
+| 30d | 2026-11-06 | 2 | 24 | 0 | 2 | 0 | 31 |
+| last60d | 2026-10-07 | 3 | 34 | 1 | 5 | 3 | 43 |
+| 90d | 2026-09-07 | 3 | 48 | 1 | 8 | 6 | 61 |
+| last180d | 2026-06-09 | 3 | 75 | 5 | 9 | 8 | 83 |
+| 360d | 2025-12-11 | 17 | 139 | 9 | 48 | 15 | 207 |
+| last720d | 2024-12-16 | 19 | 156 | 10 | 64 | 15 | 229 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for chess-tui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:40:33Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:41:42Z._
