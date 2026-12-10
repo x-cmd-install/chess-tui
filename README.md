@@ -33,7 +33,7 @@ Total: **19,956** lines of code across **138** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.9.0` (2026-11-20)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-10
 - **Assets in release**: 7
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **19,956** lines of code across **138** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 199 · **Open PRs**: 10 · **Closed issues**: 129 · **Open issues**: 19 · **Commits**: 345
+- **Releases**: 29 · **Merged PRs**: 201 · **Open PRs**: 13 · **Closed issues**: 129 · **Open issues**: 19 · **Commits**: 347
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 16 | 0 | 1 | 0 | 18 |
-| last60d | 2026-10-10 | 3 | 34 | 1 | 5 | 3 | 42 |
-| 90d | 2026-09-10 | 3 | 45 | 1 | 8 | 6 | 61 |
-| last180d | 2026-06-12 | 3 | 71 | 5 | 9 | 8 | 79 |
-| 360d | 2025-12-14 | 15 | 136 | 9 | 46 | 15 | 166 |
-| last720d | 2024-12-19 | 19 | 156 | 10 | 63 | 15 | 228 |
+| 30d | 2026-11-10 | 1 | 18 | 3 | 1 | 0 | 20 |
+| last60d | 2026-10-11 | 3 | 36 | 4 | 5 | 3 | 44 |
+| 90d | 2026-09-11 | 3 | 47 | 4 | 8 | 6 | 63 |
+| last180d | 2026-06-13 | 3 | 73 | 8 | 9 | 8 | 81 |
+| 360d | 2025-12-15 | 14 | 138 | 12 | 46 | 15 | 168 |
+| last720d | 2024-12-20 | 19 | 158 | 13 | 63 | 15 | 230 |
 
 ## Release assets
 
@@ -67,17 +67,6 @@ Total: **19,956** lines of code across **138** files in the top 5 languages.
 | [chess-tui_2.9.0-1_amd64.deb](https://github.com/thomas-mauran/chess-tui/releases/download/2.9.0/chess-tui_2.9.0-1_amd64.deb) | 2.1 MiB | `runtime/deb/amd64` |
 | [SHA256SUMS](https://github.com/thomas-mauran/chess-tui/releases/download/2.9.0/SHA256SUMS) | 654 B | `other` |
 
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/chess-tui). **7** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.9.0` | ✅ latest |
-| Nix unstable | `2.9.0` | ✅ latest |
-| Void | `2.8.0` | ⚠️ outdated |
-| Alpine edge | `2.7.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for chess-tui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `chess-tui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +76,4 @@ Install metadata for chess-tui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:24:07Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:36:05Z._
