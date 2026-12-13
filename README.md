@@ -48,12 +48,12 @@ Total: **19,956** lines of code across **138** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 13 | 3 | 1 | 0 | 20 |
-| last60d | 2026-10-13 | 3 | 36 | 4 | 5 | 3 | 44 |
-| 90d | 2026-09-13 | 3 | 47 | 4 | 8 | 6 | 63 |
-| last180d | 2026-06-15 | 3 | 73 | 8 | 9 | 8 | 81 |
-| 360d | 2025-12-17 | 12 | 134 | 12 | 37 | 15 | 168 |
-| last720d | 2024-12-22 | 19 | 158 | 13 | 63 | 15 | 230 |
+| 30d | 2026-11-13 | 1 | 13 | 3 | 1 | 0 | 12 |
+| last60d | 2026-10-14 | 3 | 36 | 4 | 5 | 3 | 43 |
+| 90d | 2026-09-14 | 3 | 47 | 4 | 8 | 5 | 57 |
+| last180d | 2026-06-16 | 3 | 73 | 8 | 9 | 8 | 81 |
+| 360d | 2025-12-18 | 12 | 132 | 12 | 37 | 15 | 162 |
+| last720d | 2024-12-23 | 19 | 158 | 13 | 63 | 15 | 230 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for chess-tui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:01:02Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:26:41Z._
