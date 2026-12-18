@@ -33,27 +33,27 @@ Total: **19,956** lines of code across **138** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.9.0` (2026-11-20)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-17
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,241 · **Forks**: 86 · **Open issues**: 148 · **Contributors**: 44
+- **Stars**: 1,243 · **Forks**: 86 · **Open issues**: 148 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 201 · **Open PRs**: 13 · **Closed issues**: 129 · **Open issues**: 19 · **Commits**: 347
+- **Releases**: 29 · **Merged PRs**: 204 · **Open PRs**: 13 · **Closed issues**: 129 · **Open issues**: 19 · **Commits**: 350
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 12 | 3 | 0 | 0 | 12 |
-| last60d | 2026-10-18 | 3 | 32 | 4 | 5 | 3 | 43 |
-| 90d | 2026-09-18 | 3 | 44 | 4 | 8 | 5 | 57 |
-| last180d | 2026-06-20 | 3 | 73 | 8 | 9 | 8 | 81 |
-| 360d | 2025-12-22 | 12 | 128 | 12 | 36 | 15 | 162 |
-| last720d | 2024-12-27 | 19 | 158 | 13 | 63 | 15 | 230 |
+| 30d | 2026-11-18 | 1 | 15 | 3 | 0 | 0 | 15 |
+| last60d | 2026-10-19 | 3 | 35 | 4 | 5 | 2 | 46 |
+| 90d | 2026-09-19 | 3 | 47 | 4 | 8 | 5 | 60 |
+| last180d | 2026-06-21 | 3 | 76 | 8 | 9 | 8 | 84 |
+| 360d | 2025-12-23 | 12 | 131 | 12 | 36 | 15 | 165 |
+| last720d | 2024-12-28 | 19 | 161 | 13 | 63 | 15 | 233 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for chess-tui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:50:17Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:13:32Z._
