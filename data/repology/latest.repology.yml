@@ -1,3 +1,36 @@
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: chess-tui
+  binname: chess-tui
+  visiblename: chess-tui
+  version: 2.9.0
+  origversion: 2.9.0-2
+  status: newest
+  summary: Play chess in your terminal
+  licenses:
+    - MIT
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: chess-tui
+  binname: chess-tui
+  visiblename: chess-tui
+  version: 2.9.0
+  origversion: 2.9.0-2
+  status: newest
+  summary: Play chess in your terminal
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: chess-tui
+  binname: chess-tui
+  visiblename: chess-tui
+  version: 2.9.0
+  origversion: 2.9.0-2
+  status: newest
+  summary: Play chess in your terminal
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: chess-tui
@@ -53,39 +86,6 @@
     - MIT
 - repo: artix
   subrepo: galaxy
-  srcname: chess-tui
-  binname: chess-tui
-  visiblename: chess-tui
-  version: 2.9.0
-  origversion: 2.9.0-1
-  status: newest
-  summary: Play chess in your terminal
-  licenses:
-    - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: chess-tui
-  binname: chess-tui
-  visiblename: chess-tui
-  version: 2.8.0
-  origversion: 2.8.0-2
-  status: outdated
-  summary: Play chess in your terminal
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: chess-tui
-  binname: chess-tui
-  visiblename: chess-tui
-  version: 2.9.0
-  origversion: 2.9.0-1
-  status: newest
-  summary: Play chess in your terminal
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
   srcname: chess-tui
   binname: chess-tui
   visiblename: chess-tui
