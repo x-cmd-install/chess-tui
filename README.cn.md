@@ -48,12 +48,12 @@ x install chess-tui
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 9 | 3 | 0 | 0 | 15 |
-| last60d | 2026-10-21 | 3 | 34 | 4 | 3 | 2 | 46 |
-| 90d | 2026-09-21 | 3 | 47 | 4 | 8 | 5 | 60 |
-| last180d | 2026-06-23 | 3 | 76 | 8 | 9 | 8 | 84 |
-| 360d | 2025-12-25 | 12 | 131 | 12 | 36 | 15 | 165 |
-| last720d | 2024-12-30 | 19 | 161 | 13 | 63 | 15 | 233 |
+| 30d | 2026-11-21 | 0 | 9 | 3 | 0 | 0 | 7 |
+| last60d | 2026-10-22 | 2 | 34 | 3 | 3 | 1 | 36 |
+| 90d | 2026-09-22 | 3 | 47 | 4 | 8 | 4 | 60 |
+| last180d | 2026-06-24 | 3 | 76 | 8 | 9 | 8 | 84 |
+| 360d | 2025-12-26 | 12 | 131 | 12 | 36 | 15 | 164 |
+| last720d | 2024-12-31 | 19 | 161 | 13 | 63 | 15 | 233 |
 
 ## Release 资产
 
@@ -67,6 +67,17 @@ x install chess-tui
 | [chess-tui_2.9.0-1_amd64.deb](https://github.com/thomas-mauran/chess-tui/releases/download/2.9.0/chess-tui_2.9.0-1_amd64.deb) | 2.1 MiB | `runtime/deb/amd64` |
 | [SHA256SUMS](https://github.com/thomas-mauran/chess-tui/releases/download/2.9.0/SHA256SUMS) | 654 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/chess-tui) 上共有 **19** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**11** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.9.0` | ✅ latest |
+| Nix unstable | `2.9.0` | ✅ latest |
+| Void | `2.8.0` | ⚠️ outdated |
+| Alpine edge | `2.7.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 chess-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `chess-tui` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +87,4 @@ chess-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T04:57:20Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:30:51Z._
