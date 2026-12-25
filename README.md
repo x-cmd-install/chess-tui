@@ -33,27 +33,27 @@ Total: **19,956** lines of code across **138** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.9.0` (2026-11-20)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-24
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,245 · **Forks**: 87 · **Open issues**: 148 · **Contributors**: 44
+- **Stars**: 1,247 · **Forks**: 87 · **Open issues**: 148 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 204 · **Open PRs**: 13 · **Closed issues**: 129 · **Open issues**: 19 · **Commits**: 350
+- **Releases**: 29 · **Merged PRs**: 205 · **Open PRs**: 13 · **Closed issues**: 129 · **Open issues**: 19 · **Commits**: 351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 9 | 3 | 0 | 0 | 7 |
-| last60d | 2026-10-25 | 2 | 33 | 3 | 2 | 1 | 36 |
-| 90d | 2026-09-25 | 3 | 45 | 4 | 8 | 4 | 60 |
-| last180d | 2026-06-27 | 3 | 73 | 8 | 9 | 8 | 84 |
-| 360d | 2025-12-29 | 12 | 131 | 12 | 36 | 15 | 164 |
-| last720d | 2025-01-03 | 19 | 161 | 13 | 63 | 15 | 233 |
+| 30d | 2026-11-25 | 0 | 10 | 3 | 0 | 0 | 8 |
+| last60d | 2026-10-26 | 2 | 34 | 3 | 2 | 1 | 37 |
+| 90d | 2026-09-26 | 3 | 46 | 4 | 8 | 4 | 61 |
+| last180d | 2026-06-28 | 3 | 74 | 8 | 9 | 8 | 85 |
+| 360d | 2025-12-30 | 12 | 132 | 12 | 36 | 15 | 165 |
+| last720d | 2025-01-04 | 19 | 162 | 13 | 63 | 15 | 234 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for chess-tui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:00:17Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:55:47Z._
