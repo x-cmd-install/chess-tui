@@ -38,7 +38,7 @@ x install chess-tui
 
 ## 流行度
 
-- **Star**: 1,247 · **Fork**: 87 · **开放 issue**: 148 · **贡献者**: 44
+- **Star**: 1,248 · **Fork**: 87 · **开放 issue**: 148 · **贡献者**: 44
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install chess-tui
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 8 | 3 | 0 | 0 | 8 |
-| last60d | 2026-10-28 | 2 | 34 | 3 | 2 | 1 | 37 |
-| 90d | 2026-09-28 | 3 | 43 | 4 | 8 | 4 | 61 |
-| last180d | 2026-06-30 | 3 | 74 | 8 | 9 | 8 | 85 |
-| 360d | 2026-01-01 | 12 | 132 | 12 | 36 | 15 | 165 |
-| last720d | 2025-01-06 | 19 | 162 | 13 | 63 | 15 | 234 |
+| 30d | 2026-11-28 | 0 | 8 | 3 | 0 | 0 | 6 |
+| last60d | 2026-10-29 | 2 | 33 | 3 | 2 | 1 | 37 |
+| 90d | 2026-09-29 | 3 | 43 | 4 | 8 | 4 | 49 |
+| last180d | 2026-07-01 | 3 | 74 | 8 | 9 | 8 | 85 |
+| 360d | 2026-01-02 | 12 | 132 | 12 | 36 | 15 | 163 |
+| last720d | 2025-01-07 | 19 | 162 | 13 | 63 | 15 | 234 |
 
 ## Release 资产
 
@@ -67,6 +67,17 @@ x install chess-tui
 | [chess-tui_2.9.0-1_amd64.deb](https://github.com/thomas-mauran/chess-tui/releases/download/2.9.0/chess-tui_2.9.0-1_amd64.deb) | 2.1 MiB | `runtime/deb/amd64` |
 | [SHA256SUMS](https://github.com/thomas-mauran/chess-tui/releases/download/2.9.0/SHA256SUMS) | 654 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/chess-tui) 上共有 **19** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**11** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.9.0` | ✅ latest |
+| Nix unstable | `2.9.0` | ✅ latest |
+| Void | `2.8.0` | ⚠️ outdated |
+| Alpine edge | `2.7.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 chess-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `chess-tui` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +87,4 @@ chess-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:38:32Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:14:56Z._
